@@ -1,0 +1,254 @@
+{
+  "name": "GeneratedPost",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Post title/label"
+    },
+    "content": {
+      "type": "string",
+      "description": "The LinkedIn post content"
+    },
+    "strategy": {
+      "type": "string",
+      "enum": [
+        "targeted_role",
+        "storytelling",
+        "urgency",
+        "social_proof",
+        "niche_community",
+        "carousel_text"
+      ],
+      "description": "Post strategy type"
+    },
+    "campaign_id": {
+      "type": "string",
+      "description": "Reference to Campaign entity id"
+    },
+    "target_roles": {
+      "type": "string",
+      "description": "Which roles this post targets"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "scheduled",
+        "published"
+      ],
+      "default": "draft"
+    },
+    "scheduled_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date the post is scheduled to be published"
+    },
+    "scheduled_time": {
+      "type": "string",
+      "description": "Time the post is scheduled (HH:MM format)"
+    },
+    "needs_review": {
+      "type": "boolean",
+      "default": false,
+      "description": "If true, scheduled publish is blocked until the post is reviewed (opt-in per-post review gate)."
+    },
+    "linkedin_post_id": {
+      "type": "string",
+      "description": "LinkedIn UGC post URN"
+    },
+    "twitter_post_id": {
+      "type": "string",
+      "description": "Twitter/X tweet ID"
+    },
+    "fb_post_id": {
+      "type": "string",
+      "description": "Facebook post ID"
+    },
+    "ig_post_id": {
+      "type": "string",
+      "description": "Instagram media ID"
+    },
+    "media_type": {
+      "type": "string",
+      "enum": ["IMAGE", "VIDEO", "CAROUSEL_ALBUM", "REELS", "TEXT"],
+      "description": "Media type, used for posts imported from Instagram so analytics can compare reels vs images. Defaults blank for text-only platforms; only set for IG-imported posts."
+    },
+    "imported_from": {
+      "type": "string",
+      "enum": ["instagram"],
+      "description": "If this post was discovered by an import (not published through the app), names the platform it was imported from. Lets analytics distinguish app-published vs externally-published posts."
+    },
+    "threads_post_id": {
+      "type": "string",
+      "description": "Threads post ID"
+    },
+    "bsky_post_id": {
+      "type": "string",
+      "description": "Bluesky post URI"
+    },
+    "mastodon_post_id": {
+      "type": "string",
+      "description": "Mastodon status ID"
+    },
+    "impressions": {
+      "type": "number",
+      "default": 0
+    },
+    "clicks": {
+      "type": "number",
+      "default": 0
+    },
+    "likes": {
+      "type": "number",
+      "default": 0,
+      "description": "LinkedIn reactions/likes"
+    },
+    "comments": {
+      "type": "number",
+      "default": 0,
+      "description": "LinkedIn comments"
+    },
+    "shares": {
+      "type": "number",
+      "default": 0,
+      "description": "LinkedIn reposts/shares"
+    },
+    "referrals": {
+      "type": "number",
+      "default": 0
+    },
+    "interviews": {
+      "type": "number",
+      "default": 0
+    },
+    "certified": {
+      "type": "number",
+      "default": 0
+    },
+    "hired": {
+      "type": "number",
+      "default": 0
+    },
+    "last_synced_at": {
+      "type": "string",
+      "description": "ISO timestamp of last LinkedIn sync"
+    },
+    "twitter_impressions": {
+      "type": "number",
+      "default": 0
+    },
+    "twitter_likes": {
+      "type": "number",
+      "default": 0
+    },
+    "twitter_replies": {
+      "type": "number",
+      "default": 0
+    },
+    "twitter_retweets": {
+      "type": "number",
+      "default": 0
+    },
+    "twitter_link_clicks": {
+      "type": "number",
+      "default": 0
+    },
+    "fb_impressions": {
+      "type": "number",
+      "default": 0
+    },
+    "fb_likes": {
+      "type": "number",
+      "default": 0
+    },
+    "fb_comments": {
+      "type": "number",
+      "default": 0
+    },
+    "fb_shares": {
+      "type": "number",
+      "default": 0
+    },
+    "fb_link_clicks": {
+      "type": "number",
+      "default": 0
+    },
+    "ig_impressions": {
+      "type": "number",
+      "default": 0
+    },
+    "ig_likes": {
+      "type": "number",
+      "default": 0
+    },
+    "ig_comments": {
+      "type": "number",
+      "default": 0
+    },
+    "ig_shares": {
+      "type": "number",
+      "default": 0
+    },
+    "ig_saves": {
+      "type": "number",
+      "default": 0
+    },
+    "ig_reach": {
+      "type": "number",
+      "default": 0
+    },
+    "threads_views": {
+      "type": "number",
+      "default": 0
+    },
+    "threads_likes": {
+      "type": "number",
+      "default": 0
+    },
+    "threads_replies": {
+      "type": "number",
+      "default": 0
+    },
+    "threads_reposts": {
+      "type": "number",
+      "default": 0
+    },
+    "bsky_likes": {
+      "type": "number",
+      "default": 0
+    },
+    "bsky_replies": {
+      "type": "number",
+      "default": 0
+    },
+    "bsky_reposts": {
+      "type": "number",
+      "default": 0
+    },
+    "bsky_quotes": {
+      "type": "number",
+      "default": 0
+    },
+    "mastodon_favourites": {
+      "type": "number",
+      "default": 0
+    },
+    "mastodon_boosts": {
+      "type": "number",
+      "default": 0
+    },
+    "mastodon_replies": {
+      "type": "number",
+      "default": 0
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "title",
+    "content",
+    "strategy"
+  ]
+}
